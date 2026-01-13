@@ -1,0 +1,49 @@
+.title {
+    text-align: center;
+}
+
+body{
+    font-family: cursive;
+}
+
+.title h1{
+    background-color: #fde68a;
+}
+
+body{;
+    background-color: #fff7ed;
+}
+
+.link{
+    background-color: #fed7aa;
+}
+
+.link a{
+    text-decoration: none;
+    color:#863e26;
+    font-weight: bold;
+    margin:0 5px;
+}
+
+.title img {
+    margin:20px;
+}
+
+.main1,.main2,.main3{
+    background-color: white;
+}
+
+.main2 li:hover{
+    background-color: #863e26;
+    color:yellow;
+}
+
+.footer{
+    text-align: center;
+    background-color:#863e26 ;
+    color:white;
+}
+
+.footer p{
+    margin:2px 0;
+}
